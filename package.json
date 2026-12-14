@@ -71,9 +71,9 @@
   },
   "dependencies": {
     "@maplibre/geojson-vt": "6.3.0",
-    "@maplibre/vt-pbf": "4.3.2",
-    "@modelcontextprotocol/sdk": "1.32.1",
-    "fflate": "0.8.3",
+    "@maplibre/vt-pbf": "4.3.3",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "fflate": "0.8.4",
     "ipaddr.js": "2.5.0",
     "zod": "4.6.7"
   },
